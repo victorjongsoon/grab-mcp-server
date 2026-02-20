@@ -1,0 +1,5 @@
+browser-use
+openai-agents
+python-dotenv
+mcp[cli]
+playwright

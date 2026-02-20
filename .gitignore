@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Browser session — stores login cookies, do not commit
+grab_browser_profile/
+
+# Claude Code
+.claude/
